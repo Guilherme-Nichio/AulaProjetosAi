@@ -1,0 +1,551 @@
+ID Cliente,Produto Visualizado,Histórico de Navegação,Campanha,Dias desde a última compra,Produto Comprado
+Scott Lang,Pinças de Freio,Redes Sociais,0,64,1
+Professor X,Pinças de Freio,Página de Oferta,0,85,1
+Drax,Tubo de Escape,Email Marketing,0,249,0
+Nebula,Correia Serpentina,Busca,1,210,0
+Hope van Dyne,Bomba de Água,Página de Oferta,0,280,1
+Wasp,Fluido de Transmissão,Busca,0,164,0
+Jessica Jones,Mangueira de Radiador,Redes Sociais,1,194,1
+Hope van Dyne,Bobina de Ignição,Anúncio,0,20,1
+Ego o Planeta Vivo,Junta Homocinética,Email Marketing,0,188,1
+Nick Fury,Correia de Distribuição,Anúncio,0,158,1
+Havok,Pastilhas de Freio,Redes Sociais,0,14,1
+Pantera Negra,Conversor Catalítico,Recomendação,0,195,0
+Mulher-Hulk,Fluido de Freio,Busca,0,143,1
+Loki,Kit de Embreagem,Email Marketing,1,184,0
+Rocket Raccoon,Pastilhas de Freio,Página de Oferta,0,20,0
+Homem de Gelo,Amortecedores,Redes Sociais,0,246,1
+Visão,Kit de Suspensão,Anúncio,1,130,0
+Doutor Estranho,Faróis,Página de Oferta,1,222,1
+Kang o Conquistador,Fluido de Transmissão,Recomendação,1,164,0
+Ms Marvel,Polia Tensora,Redes Sociais,1,59,0
+Capitã Marvel,Correia Serpentina,Busca,0,294,1
+Thor Odinson,Kit de Suspensão,Email Marketing,1,131,0
+Surfista Prateado,Estéreo Automotivo,Recomendação,0,153,0
+Natasha Romanoff,Kit de Embreagem,Redes Sociais,1,107,0
+Wanda Maximoff,Fluido de Freio,Busca,1,131,1
+Senhor das Estrelas,Tampa do Distribuidor,Email Marketing,1,72,0
+Jean Grey,Eixo de Transmissão,Email Marketing,1,44,0
+Galactus,Kit de Suspensão,Email Marketing,0,274,1
+Adam Warlock,Estéreo Automotivo,Recomendação,1,251,0
+Pepper Potts,Rodas,Redes Sociais,0,101,1
+Cavaleiro da Lua,Radiador,Anúncio,1,105,1
+Peter Parker,Kit de Embreagem,Anúncio,1,89,1
+Viúva Negra,Bateria,Recomendação,0,240,0
+Bruce Banner,Pinças de Freio,Email Marketing,1,291,1
+Professor X,Tubo de Escape,Email Marketing,1,235,1
+Scott Lang,Mangueira de Radiador,Recomendação,1,145,1
+Pantera Negra,Mangueira de Radiador,Recomendação,1,64,0
+Anjo,Bomba de Direção Hidráulica,Busca,1,18,1
+Surfista Prateado,Pastilhas de Freio,Redes Sociais,1,29,1
+Galactus,Bomba de Direção Hidráulica,Recomendação,1,171,1
+Jean Grey,Filtro de Óleo,Página de Oferta,1,78,1
+Viúva Negra,Tubo de Escape,Recomendação,1,263,0
+Pepper Potts,Radiador,Busca,1,163,1
+Carol Danvers,Pastilhas de Freio,Recomendação,1,274,0
+Tony Stark,Óleo de Motor,Página de Oferta,0,153,0
+Homem-Formiga,Alternador,Página de Oferta,0,114,0
+Steve Rogers,Faróis,Email Marketing,0,185,1
+Doutor Estranho,Alternador,Email Marketing,1,73,1
+Blade,Polia Tensora,Busca,1,64,0
+Falcão,Radiador,Recomendação,1,257,0
+Venom,Tampa do Distribuidor,Anúncio,1,247,0
+Magneto,Rotor,Página de Oferta,0,144,1
+James Rhodes,Junta Homocinética,Recomendação,0,112,1
+Jessica Jones,Silenciador,Anúncio,0,236,0
+Colossus,Rolamentos de Roda,Recomendação,0,25,1
+Wolverine,Óleo de Motor,Busca,1,76,1
+Natasha Romanoff,Faróis,Email Marketing,0,126,0
+Ultron,Tubo de Escape,Email Marketing,0,159,0
+Soldado Invernal,Bobina de Ignição,Recomendação,0,22,0
+Sam Wilson,Anticongelante,Busca,1,8,0
+Senhor das Estrelas,Tubo de Escape,Busca,1,40,1
+Surfista Prateado,Polia Tensora,Email Marketing,0,19,0
+Bucky Barnes,Radiador,Página de Oferta,1,105,0
+Senhor das Estrelas,Cilindro Mestre,Anúncio,1,150,0
+Doutor Destino,Tubo de Escape,Email Marketing,0,26,1
+Nick Fury,Junta Homocinética,Página de Oferta,1,131,1
+Demolidor,Pneus,Redes Sociais,1,127,1
+Bruce Banner,Bomba de Água,Recomendação,1,248,0
+Gamora,Silenciador,Busca,0,209,1
+Capitão América,Rotor,Redes Sociais,0,105,0
+Doutor Estranho,Filtro de Óleo,Email Marketing,1,126,1
+Hope van Dyne,Correia Serpentina,Anúncio,1,295,1
+Carnificina,Correia do Alternador,Redes Sociais,0,297,0
+Ciclope,Tubo de Escape,Email Marketing,0,11,0
+Wanda Maximoff,Pinças de Freio,Busca,0,285,0
+Surfista Prateado,Fluido de Freio,Redes Sociais,1,42,0
+Wasp,Rodas,Email Marketing,0,75,0
+Justiceiro,Rolamentos de Roda,Recomendação,1,131,0
+Venom,Tubo de Escape,Anúncio,1,152,0
+Ultron,Pneus,Página de Oferta,0,260,1
+Justiceiro,Silenciador,Recomendação,0,116,1
+Deadpool,Filtro de Ar,Recomendação,0,197,0
+Senhor das Estrelas,Palhetas de Para-brisa,Redes Sociais,1,26,1
+Loki,Junta Homocinética,Email Marketing,0,157,0
+Jessica Jones,Eixo de Transmissão,Email Marketing,0,233,0
+Surfista Prateado,Pneus,Redes Sociais,0,134,1
+Doutor Destino,Rolamentos de Roda,Página de Oferta,1,0,1
+Cavaleiro da Lua,Alternador,Anúncio,0,252,0
+Groot,Bateria,Email Marketing,0,185,0
+Carnificina,Bobina de Ignição,Redes Sociais,0,160,0
+Homem de Ferro,Anticongelante,Email Marketing,0,130,0
+Clint Barton,Rotor,Redes Sociais,1,199,0
+Scott Lang,Correia Serpentina,Email Marketing,1,30,1
+Vampira,Polia Tensora,Redes Sociais,1,280,1
+Doutor Estranho,Estéreo Automotivo,Página de Oferta,0,246,1
+Mercúrio,Óleo de Motor,Busca,1,83,1
+Galactus,Anticongelante,Recomendação,1,57,0
+Ms Marvel,Bobina de Ignição,Busca,1,84,1
+Doutor Estranho,Tubo de Escape,Recomendação,1,147,0
+Visão,Rotor,Email Marketing,1,144,0
+Wasp,Termostato,Redes Sociais,1,97,0
+Homem de Ferro,Bomba de Direção Hidráulica,Página de Oferta,1,10,0
+Kitty Pryde,Fluido de Freio,Redes Sociais,1,196,0
+T'Challa,Amortecedores,Email Marketing,1,154,1
+Galactus,Fluido de Transmissão,Redes Sociais,0,79,0
+Clint Barton,Radiador,Recomendação,0,211,1
+Jean Grey,Kit de Suspensão,Recomendação,0,91,0
+Professor X,Bateria,Redes Sociais,1,154,1
+Mystério,Correia do Alternador,Recomendação,1,1,1
+Anjo,Termostato,Página de Oferta,1,117,1
+Blade,Radiador,Página de Oferta,0,198,1
+Carol Danvers,Correia Serpentina,Página de Oferta,1,274,0
+Peter Parker,Alternador,Página de Oferta,0,236,1
+Nick Fury,Fluido de Freio,Email Marketing,1,141,0
+Peter Parker,Radiador,Redes Sociais,1,192,1
+Natasha Romanoff,Bomba de Combustível,Email Marketing,0,249,0
+Sam Wilson,Pneus,Busca,0,38,1
+Ultron,Amortecedores,Email Marketing,0,0,1
+Thor Odinson,Mangueira de Radiador,Recomendação,0,192,0
+Homem de Ferro,Kit de Embreagem,Redes Sociais,1,28,1
+Ms Marvel,Alternador,Recomendação,0,72,0
+Tempestade,Kit de Embreagem,Busca,0,64,0
+Ciclope,Conversor Catalítico,Anúncio,0,170,0
+Gavião Arqueiro,Kit de Embreagem,Redes Sociais,0,143,1
+James Rhodes,Polia Tensora,Recomendação,0,217,0
+Kang o Conquistador,Radiador,Recomendação,1,244,0
+Ultron,Anticongelante,Página de Oferta,0,214,0
+Feiticeira Escarlate,Bobina de Ignição,Busca,0,261,0
+Anjo,Rolamentos de Roda,Página de Oferta,1,259,0
+Galactus,Pneus,Anúncio,1,101,0
+Nebula,Kit de Embreagem,Busca,1,257,1
+Kang o Conquistador,Bomba de Direção Hidráulica,Email Marketing,1,99,1
+Motoqueiro Fantasma,Pneus,Recomendação,1,60,1
+Sam Wilson,Conversor Catalítico,Página de Oferta,1,101,1
+Wolverine,Tubo de Escape,Redes Sociais,0,198,1
+Kang o Conquistador,Filtro de Ar,Recomendação,1,147,1
+Jean Grey,Tampa do Distribuidor,Recomendação,1,29,1
+Viúva Negra,Kit de Embreagem,Recomendação,0,14,1
+Pepper Potts,Pastilhas de Freio,Redes Sociais,1,122,1
+Capitã Marvel,Alternador,Redes Sociais,1,174,0
+Jessica Jones,Filtro de Ar,Anúncio,0,162,0
+Scott Lang,Filtro de Ar,Recomendação,0,18,1
+Luke Cage,Tampa do Distribuidor,Página de Oferta,0,145,1
+Peter Parker,Bomba de Água,Recomendação,1,103,0
+Bishop,Correia Serpentina,Página de Oferta,1,246,1
+Sam Wilson,Rolamentos de Roda,Busca,1,212,1
+Pantera Negra,Polia Tensora,Email Marketing,1,236,1
+Gamora,Rolamentos de Roda,Busca,1,131,0
+Drax,Fluido de Freio,Recomendação,1,193,0
+Soldado Invernal,Palhetas de Para-brisa,Busca,0,110,1
+Homem-Formiga,Cilindro Mestre,Página de Oferta,1,7,1
+Loki Laufeyson,Kit de Embreagem,Anúncio,1,93,1
+Doutor Destino,Bomba de Direção Hidráulica,Busca,1,277,1
+Doutor Destino,Amortecedores,Email Marketing,1,43,1
+Havok,Palhetas de Para-brisa,Página de Oferta,0,162,1
+Ego o Planeta Vivo,Palhetas de Para-brisa,Anúncio,0,25,0
+Mulher-Hulk,Alternador,Busca,1,89,1
+Mystério,Polia Tensora,Busca,1,42,1
+Capitão América,Tampa do Distribuidor,Busca,0,226,0
+Professor X,Bomba de Direção Hidráulica,Página de Oferta,1,29,0
+Professor X,Pastilhas de Freio,Recomendação,1,2,0
+Bishop,Mangueira de Radiador,Anúncio,0,294,1
+Soldado Invernal,Conversor Catalítico,Busca,0,178,0
+Kang o Conquistador,Kit de Suspensão,Email Marketing,1,33,0
+Sam Wilson,Conversor Catalítico,Página de Oferta,1,269,1
+Tony Stark,Óleo de Motor,Anúncio,0,183,1
+Homem de Gelo,Discos de Freio,Página de Oferta,1,268,0
+James Rhodes,Kit de Embreagem,Anúncio,1,269,0
+Justiceiro,Anticongelante,Email Marketing,1,255,0
+Kitty Pryde,Silenciador,Página de Oferta,1,151,1
+Groot,Conversor Catalítico,Anúncio,1,7,1
+Blade,Pastilhas de Freio,Busca,0,164,1
+Natasha Romanoff,Discos de Freio,Email Marketing,1,300,1
+Hope van Dyne,Eixo de Transmissão,Recomendação,1,4,1
+Feiticeira Escarlate,Kit de Suspensão,Redes Sociais,0,116,1
+Rei do Crime,Kit de Suspensão,Redes Sociais,1,289,1
+Soldado Invernal,Polia Tensora,Recomendação,0,204,1
+Viúva Negra,Tampa do Distribuidor,Redes Sociais,1,71,1
+Deadpool,Cilindro Mestre,Anúncio,0,6,1
+Luke Cage,Eixo de Transmissão,Anúncio,1,165,1
+Ultron,Correia Serpentina,Email Marketing,1,46,0
+Ciclope,Polia Tensora,Busca,1,273,0
+Homem-Aranha,Rotor,Busca,1,150,0
+Tempestade,Junta Homocinética,Página de Oferta,1,238,0
+Kitty Pryde,Rodas,Email Marketing,0,142,1
+Falcão,Rodas,Anúncio,0,205,1
+Vampira,Termostato,Busca,1,299,0
+Luke Cage,Rolamentos de Roda,Email Marketing,0,215,0
+Professor X,Rolamentos de Roda,Redes Sociais,1,161,0
+Bishop,Filtro de Ar,Busca,1,47,0
+Hulk,Termostato,Redes Sociais,0,32,1
+Motoqueiro Fantasma,Termostato,Busca,1,52,0
+Natasha Romanoff,Óleo de Motor,Email Marketing,0,163,0
+Mercúrio,Tampa do Distribuidor,Busca,1,220,0
+Pepper Potts,Palhetas de Para-brisa,Página de Oferta,0,57,0
+Ego o Planeta Vivo,Filtro de Óleo,Recomendação,1,257,0
+Viúva Negra,Silenciador,Email Marketing,1,159,0
+Hope van Dyne,Fluido de Transmissão,Anúncio,0,135,1
+Anjo,Faróis,Anúncio,0,128,1
+Mercúrio,Rodas,Busca,0,173,0
+Bishop,Kit de Suspensão,Redes Sociais,0,239,1
+Anjo,Polia Tensora,Busca,0,195,1
+Visão,Kit de Embreagem,Busca,0,186,1
+Hulk,Pinças de Freio,Anúncio,1,262,1
+Wolverine,Bateria,Anúncio,1,196,0
+Adam Warlock,Bomba de Direção Hidráulica,Redes Sociais,0,178,1
+Clint Barton,Óleo de Motor,Anúncio,0,295,1
+Capitã Marvel,Bobina de Ignição,Email Marketing,0,176,1
+Jessica Jones,Tubo de Escape,Anúncio,1,283,1
+Peter Parker,Fluido de Freio,Busca,0,45,0
+Clint Barton,Termostato,Redes Sociais,1,288,1
+Nebula,Polia Tensora,Email Marketing,1,82,1
+Tempestade,Mangueira de Radiador,Email Marketing,0,29,0
+Clint Barton,Pneus,Anúncio,0,105,1
+Tony Stark,Tampa do Distribuidor,Email Marketing,1,212,0
+Ms Marvel,Óleo de Motor,Recomendação,0,190,1
+Nova,Radiador,Email Marketing,0,173,0
+Demolidor,Correia de Distribuição,Busca,0,65,1
+Ultron,Vela de Ignição,Redes Sociais,1,162,1
+Homem-Aranha,Polia Tensora,Página de Oferta,0,219,0
+Pepper Potts,Estéreo Automotivo,Página de Oferta,1,250,0
+Carnificina,Pastilhas de Freio,Busca,1,91,1
+Clint Barton,Bomba de Água,Redes Sociais,0,16,0
+Doutor Destino,Silenciador,Recomendação,0,30,0
+Nick Fury,Radiador,Redes Sociais,0,269,0
+Luke Cage,Amortecedores,Página de Oferta,0,205,1
+Nebula,Eixo de Transmissão,Busca,1,161,0
+Magneto,Fluido de Freio,Redes Sociais,0,140,0
+Vampira,Polia Tensora,Página de Oferta,1,201,1
+Tony Stark,Rodas,Busca,1,154,1
+Carol Danvers,Rodas,Anúncio,0,81,0
+Carnificina,Polia Tensora,Recomendação,1,238,0
+Jessica Jones,Fluido de Transmissão,Email Marketing,1,153,1
+Wasp,Kit de Embreagem,Redes Sociais,0,47,1
+Venom,Radiador,Email Marketing,1,98,0
+Rocket Raccoon,Tubo de Escape,Email Marketing,1,96,1
+Scott Lang,Kit de Embreagem,Anúncio,1,131,0
+Nebula,Filtro de Óleo,Redes Sociais,1,224,1
+Colossus,Anticongelante,Busca,0,114,1
+Sam Wilson,Mangueira de Radiador,Anúncio,0,176,0
+Mystério,Cilindro Mestre,Email Marketing,1,299,1
+Anjo,Tampa do Distribuidor,Redes Sociais,0,273,1
+Psylocke,Alternador,Página de Oferta,1,145,1
+Anjo,Termostato,Anúncio,0,79,0
+Mantis,Radiador,Email Marketing,0,216,0
+Motoqueiro Fantasma,Discos de Freio,Redes Sociais,1,75,0
+Loki,Bomba de Combustível,Recomendação,1,273,0
+Motoqueiro Fantasma,Rotor,Email Marketing,1,101,0
+Senhor das Estrelas,Faróis,Anúncio,1,191,1
+Cavaleiro da Lua,Estéreo Automotivo,Página de Oferta,1,11,1
+Tony Stark,Polia Tensora,Email Marketing,1,49,1
+Doutor Estranho,Radiador,Redes Sociais,1,209,1
+Doutor Destino,Bomba de Água,Anúncio,0,216,0
+Fera,Eixo de Transmissão,Anúncio,1,17,0
+Bruce Banner,Polia Tensora,Redes Sociais,0,220,1
+Doutor Estranho,Pastilhas de Freio,Redes Sociais,1,252,0
+Noturno,Tampa do Distribuidor,Redes Sociais,1,66,1
+T'Challa,Fluido de Transmissão,Busca,0,99,0
+Polaris,Filtro de Óleo,Busca,0,197,0
+Hope van Dyne,Mangueira de Radiador,Busca,1,23,0
+Loki Laufeyson,Rotor,Recomendação,0,171,1
+Gamora,Óleo de Motor,Anúncio,0,116,0
+Doutor Destino,Óleo de Motor,Busca,1,100,1
+Doutor Destino,Rodas,Anúncio,0,56,0
+Homem de Gelo,Kit de Embreagem,Redes Sociais,0,287,0
+Blade,Tampa do Distribuidor,Anúncio,1,3,1
+Pantera Negra,Cilindro Mestre,Página de Oferta,1,254,1
+Tony Stark,Fluido de Transmissão,Busca,1,47,0
+Blade,Rolamentos de Roda,Email Marketing,0,100,0
+Punho de Ferro,Termostato,Recomendação,0,170,1
+Nova,Mangueira de Radiador,Redes Sociais,1,289,0
+Ego o Planeta Vivo,Fluido de Freio,Página de Oferta,0,44,0
+Tempestade,Anticongelante,Anúncio,0,207,1
+Ego o Planeta Vivo,Mangueira de Radiador,Página de Oferta,0,119,1
+Punho de Ferro,Fluido de Transmissão,Página de Oferta,1,33,0
+Capitã Marvel,Discos de Freio,Página de Oferta,0,34,1
+Jean Grey,Kit de Embreagem,Recomendação,0,134,1
+Hulk,Anticongelante,Busca,0,41,0
+Demolidor,Filtro de Óleo,Redes Sociais,1,6,0
+Peter Parker,Correia Serpentina,Página de Oferta,0,199,0
+Psylocke,Eixo de Transmissão,Recomendação,0,201,1
+Carnificina,Bomba de Direção Hidráulica,Busca,1,298,1
+Homem de Ferro,Bomba de Combustível,Anúncio,0,117,1
+Rei do Crime,Mangueira de Radiador,Email Marketing,0,151,0
+Senhor das Estrelas,Bomba de Água,Anúncio,0,110,0
+Jessica Jones,Anticongelante,Recomendação,1,158,1
+T'Challa,Estéreo Automotivo,Página de Oferta,0,111,1
+Adam Warlock,Silenciador,Email Marketing,1,41,0
+Galactus,Polia Tensora,Email Marketing,1,206,1
+Mulher-Hulk,Radiador,Email Marketing,1,135,1
+Tempestade,Tubo de Escape,Anúncio,1,264,1
+Senhor das Estrelas,Anticongelante,Recomendação,0,248,0
+Pepper Potts,Tubo de Escape,Página de Oferta,0,96,1
+Ciclope,Silenciador,Anúncio,0,90,1
+Gavião Arqueiro,Correia Serpentina,Redes Sociais,0,96,0
+Doutor Destino,Discos de Freio,Recomendação,0,22,0
+Ciclope,Faróis,Redes Sociais,0,79,0
+Deadpool,Bomba de Água,Página de Oferta,1,90,1
+Falcão,Polia Tensora,Anúncio,1,184,1
+Homem de Gelo,Vela de Ignição,Página de Oferta,0,145,0
+Colossus,Pinças de Freio,Redes Sociais,0,87,1
+Tony Stark,Polia Tensora,Email Marketing,0,120,0
+Bishop,Estéreo Automotivo,Anúncio,1,41,0
+Justiceiro,Kit de Suspensão,Página de Oferta,1,233,1
+Psylocke,Anticongelante,Página de Oferta,1,247,1
+Mulher-Hulk,Rodas,Email Marketing,0,144,0
+Jessica Jones,Bomba de Direção Hidráulica,Anúncio,0,4,1
+Gamora,Correia de Distribuição,Página de Oferta,0,204,1
+Anjo,Pastilhas de Freio,Anúncio,1,300,0
+Ultron,Correia de Distribuição,Página de Oferta,0,188,1
+Rocket Raccoon,Fluido de Freio,Busca,1,15,1
+Cavaleiro da Lua,Anticongelante,Recomendação,1,283,1
+Soldado Invernal,Fluido de Freio,Email Marketing,0,126,0
+Venom,Polia Tensora,Página de Oferta,0,269,1
+Demolidor,Cilindro Mestre,Email Marketing,0,244,0
+Thanos,Kit de Embreagem,Busca,1,204,0
+Homem-Formiga,Rodas,Busca,0,161,0
+Colossus,Vela de Ignição,Recomendação,1,76,1
+Rei do Crime,Vela de Ignição,Página de Oferta,0,56,1
+Mantis,Bomba de Combustível,Página de Oferta,1,258,1
+Fera,Pneus,Recomendação,0,116,1
+Pepper Potts,Fluido de Freio,Email Marketing,0,254,1
+Visão,Estéreo Automotivo,Página de Oferta,1,48,1
+Senhor das Estrelas,Pastilhas de Freio,Redes Sociais,1,107,0
+Wanda Maximoff,Silenciador,Anúncio,0,274,0
+Homem-Formiga,Eixo de Transmissão,Página de Oferta,1,1,0
+Visão,Pinças de Freio,Redes Sociais,1,190,0
+Tempestade,Eixo de Transmissão,Recomendação,1,26,1
+Ultron,Bomba de Direção Hidráulica,Busca,0,163,1
+Surfista Prateado,Eixo de Transmissão,Anúncio,0,70,0
+Psylocke,Vela de Ignição,Redes Sociais,0,270,1
+Wasp,Pinças de Freio,Recomendação,1,183,1
+Viúva Negra,Bateria,Redes Sociais,1,41,1
+Homem-Aranha,Bomba de Água,Anúncio,1,229,1
+Thanos,Kit de Suspensão,Recomendação,1,30,0
+Doutor Estranho,Conversor Catalítico,Busca,1,238,0
+Nova,Junta Homocinética,Email Marketing,1,263,1
+Ciclope,Tubo de Escape,Email Marketing,1,162,0
+Adam Warlock,Bomba de Água,Email Marketing,0,228,1
+Surfista Prateado,Junta Homocinética,Email Marketing,1,5,1
+Bruce Banner,Polia Tensora,Busca,1,278,1
+Nick Fury,Vela de Ignição,Redes Sociais,0,255,1
+Doutor Estranho,Discos de Freio,Anúncio,1,99,0
+Nick Fury,Bobina de Ignição,Recomendação,1,158,0
+Cavaleiro da Lua,Óleo de Motor,Redes Sociais,0,210,1
+Hope van Dyne,Rodas,Anúncio,1,230,0
+Justiceiro,Pinças de Freio,Anúncio,1,129,0
+Professor X,Rolamentos de Roda,Email Marketing,0,212,1
+Galactus,Polia Tensora,Email Marketing,1,220,1
+Venom,Óleo de Motor,Página de Oferta,1,226,1
+Noturno,Palhetas de Para-brisa,Email Marketing,0,88,1
+Homem-Formiga,Kit de Embreagem,Recomendação,0,289,1
+Colossus,Filtro de Ar,Email Marketing,0,11,1
+Tony Stark,Tampa do Distribuidor,Email Marketing,0,73,0
+Carol Danvers,Bomba de Água,Email Marketing,0,137,0
+Anjo,Bomba de Direção Hidráulica,Redes Sociais,1,117,0
+Mystério,Eixo de Transmissão,Anúncio,1,63,0
+Doutor Estranho,Tampa do Distribuidor,Busca,0,265,0
+Tempestade,Estéreo Automotivo,Busca,0,32,0
+Tony Stark,Tampa do Distribuidor,Página de Oferta,0,287,1
+Kitty Pryde,Rolamentos de Roda,Anúncio,1,138,1
+Rocket Raccoon,Junta Homocinética,Redes Sociais,1,142,0
+Mulher-Hulk,Filtro de Óleo,Redes Sociais,0,219,1
+Peter Parker,Bobina de Ignição,Anúncio,0,192,1
+Fera,Correia do Alternador,Recomendação,0,160,1
+Steve Rogers,Alternador,Anúncio,1,86,0
+Thor Odinson,Óleo de Motor,Anúncio,1,119,1
+Duende Verde,Kit de Suspensão,Página de Oferta,0,69,0
+Rei do Crime,Correia do Alternador,Redes Sociais,1,38,1
+Thor Odinson,Tampa do Distribuidor,Email Marketing,0,43,0
+Bishop,Fluido de Transmissão,Página de Oferta,1,212,0
+Professor X,Junta Homocinética,Email Marketing,1,40,0
+Nova,Óleo de Motor,Busca,1,239,0
+Galactus,Polia Tensora,Email Marketing,0,202,0
+Loki,Tampa do Distribuidor,Redes Sociais,0,53,0
+Peter Parker,Conversor Catalítico,Busca,1,67,1
+Sam Wilson,Fluido de Transmissão,Anúncio,1,65,0
+Homem de Ferro,Correia do Alternador,Recomendação,0,65,1
+Punho de Ferro,Tubo de Escape,Recomendação,0,133,0
+Nebula,Tubo de Escape,Busca,1,101,1
+Justiceiro,Discos de Freio,Recomendação,0,283,1
+Gamora,Filtro de Ar,Email Marketing,1,275,1
+Clint Barton,Discos de Freio,Anúncio,1,261,1
+Galactus,Rolamentos de Roda,Página de Oferta,1,247,0
+Colossus,Bobina de Ignição,Anúncio,0,259,0
+Senhor das Estrelas,Silenciador,Redes Sociais,0,87,1
+Blade,Faróis,Email Marketing,1,75,0
+Punho de Ferro,Faróis,Redes Sociais,1,159,0
+Doutor Estranho,Rotor,Email Marketing,1,282,0
+Thanos,Correia do Alternador,Busca,0,26,0
+Luke Cage,Polia Tensora,Busca,0,127,0
+Rei do Crime,Amortecedores,Redes Sociais,0,35,0
+Deadpool,Bobina de Ignição,Email Marketing,0,283,1
+Deadpool,Filtro de Ar,Recomendação,0,246,0
+Homem de Gelo,Palhetas de Para-brisa,Redes Sociais,1,186,1
+Adam Warlock,Rolamentos de Roda,Anúncio,0,112,1
+Feiticeira Escarlate,Eixo de Transmissão,Redes Sociais,1,197,1
+Vampira,Polia Tensora,Recomendação,1,92,1
+Wasp,Kit de Embreagem,Redes Sociais,0,174,1
+Nebula,Bomba de Direção Hidráulica,Anúncio,1,279,1
+Mulher-Hulk,Kit de Embreagem,Redes Sociais,0,134,0
+Motoqueiro Fantasma,Pneus,Anúncio,1,164,0
+Pepper Potts,Pneus,Recomendação,0,83,1
+Rei do Crime,Alternador,Busca,0,113,0
+Drax,Conversor Catalítico,Recomendação,0,124,1
+Mercúrio,Anticongelante,Recomendação,0,76,1
+Adam Warlock,Bobina de Ignição,Recomendação,1,149,0
+Nova,Tampa do Distribuidor,Anúncio,1,111,0
+Adam Warlock,Faróis,Recomendação,1,5,1
+Carol Danvers,Pastilhas de Freio,Email Marketing,0,69,1
+Scott Lang,Amortecedores,Página de Oferta,0,73,1
+Magneto,Correia Serpentina,Anúncio,0,286,1
+Justiceiro,Polia Tensora,Página de Oferta,1,229,1
+Magneto,Bateria,Recomendação,0,291,0
+Nick Fury,Pastilhas de Freio,Recomendação,1,66,1
+Motoqueiro Fantasma,Bateria,Busca,0,19,1
+Fera,Bateria,Busca,0,259,0
+Professor X,Alternador,Página de Oferta,1,76,0
+Nebula,Bomba de Combustível,Página de Oferta,1,171,0
+Vampira,Amortecedores,Recomendação,1,224,1
+Doutor Estranho,Correia do Alternador,Email Marketing,1,95,0
+Natasha Romanoff,Conversor Catalítico,Email Marketing,1,163,1
+Doutor Estranho,Termostato,Email Marketing,1,131,1
+Homem de Gelo,Bobina de Ignição,Redes Sociais,1,212,0
+Gavião Arqueiro,Bobina de Ignição,Anúncio,1,284,1
+Nova,Termostato,Anúncio,0,248,1
+Loki Laufeyson,Alternador,Recomendação,1,217,0
+Mulher-Hulk,Kit de Suspensão,Busca,0,249,1
+Loki Laufeyson,Palhetas de Para-brisa,Busca,0,157,1
+Vampira,Kit de Embreagem,Email Marketing,1,86,1
+Fera,Palhetas de Para-brisa,Email Marketing,1,67,0
+Bruce Banner,Bobina de Ignição,Busca,0,293,1
+Vampira,Junta Homocinética,Busca,1,120,0
+Homem de Gelo,Silenciador,Busca,0,126,0
+Anjo,Junta Homocinética,Anúncio,1,184,1
+Carol Danvers,Radiador,Recomendação,0,16,0
+Fera,Pinças de Freio,Email Marketing,1,79,0
+Duende Verde,Filtro de Ar,Página de Oferta,1,120,0
+Bruce Banner,Óleo de Motor,Busca,0,6,0
+Bucky Barnes,Pastilhas de Freio,Recomendação,0,229,1
+Gambit,Pinças de Freio,Redes Sociais,0,296,0
+Pepper Potts,Fluido de Freio,Busca,1,12,0
+Capitã Marvel,Estéreo Automotivo,Redes Sociais,1,13,1
+Loki Laufeyson,Junta Homocinética,Página de Oferta,1,21,1
+Gambit,Pinças de Freio,Email Marketing,1,137,0
+T'Challa,Bateria,Busca,1,54,1
+Blade,Rolamentos de Roda,Anúncio,1,171,1
+Rei do Crime,Eixo de Transmissão,Email Marketing,1,217,0
+Rei do Crime,Discos de Freio,Recomendação,1,202,1
+Tony Stark,Kit de Suspensão,Redes Sociais,1,121,1
+Noturno,Amortecedores,Recomendação,1,61,1
+Motoqueiro Fantasma,Amortecedores,Página de Oferta,0,290,1
+Viúva Negra,Faróis,Email Marketing,1,135,0
+Kitty Pryde,Correia de Distribuição,Recomendação,1,62,1
+Motoqueiro Fantasma,Óleo de Motor,Página de Oferta,0,12,0
+Tony Stark,Radiador,Email Marketing,1,189,0
+Justiceiro,Mangueira de Radiador,Página de Oferta,0,29,0
+Homem de Gelo,Pinças de Freio,Busca,0,184,0
+Ultron,Estéreo Automotivo,Anúncio,1,267,0
+Doutor Estranho,Rodas,Anúncio,0,98,0
+Senhor das Estrelas,Correia Serpentina,Email Marketing,1,48,1
+Soldado Invernal,Correia de Distribuição,Redes Sociais,0,55,1
+Bucky Barnes,Cilindro Mestre,Anúncio,1,140,0
+Nick Fury,Palhetas de Para-brisa,Recomendação,1,71,0
+Carol Danvers,Estéreo Automotivo,Busca,1,132,1
+Wasp,Mangueira de Radiador,Recomendação,0,300,0
+Gamora,Kit de Suspensão,Página de Oferta,0,218,0
+Loki,Pastilhas de Freio,Página de Oferta,1,98,0
+Blade,Fluido de Freio,Email Marketing,0,138,0
+Professor X,Bomba de Água,Recomendação,0,52,1
+Steve Rogers,Estéreo Automotivo,Recomendação,0,35,1
+Justiceiro,Tampa do Distribuidor,Redes Sociais,1,127,1
+Clint Barton,Discos de Freio,Redes Sociais,1,105,0
+Adam Warlock,Filtro de Óleo,Página de Oferta,1,278,0
+Capitã Marvel,Radiador,Email Marketing,1,132,0
+Adam Warlock,Polia Tensora,Página de Oferta,1,99,0
+Gamora,Palhetas de Para-brisa,Página de Oferta,1,220,0
+Homem-Formiga,Bomba de Combustível,Redes Sociais,1,144,0
+Fera,Silenciador,Recomendação,1,220,1
+Rocket Raccoon,Estéreo Automotivo,Página de Oferta,1,225,1
+Surfista Prateado,Bomba de Água,Redes Sociais,1,8,1
+Nebula,Filtro de Ar,Redes Sociais,1,296,0
+Doutor Estranho,Radiador,Recomendação,1,165,0
+Mercúrio,Pinças de Freio,Redes Sociais,1,115,0
+Anjo,Discos de Freio,Recomendação,0,80,1
+Pepper Potts,Junta Homocinética,Página de Oferta,1,90,0
+Falcão,Silenciador,Recomendação,1,32,0
+Mantis,Pastilhas de Freio,Redes Sociais,1,274,1
+Viúva Negra,Bomba de Direção Hidráulica,Página de Oferta,1,45,0
+Nick Fury,Tampa do Distribuidor,Recomendação,1,53,0
+Pepper Potts,Kit de Embreagem,Recomendação,0,213,0
+Scott Lang,Pneus,Página de Oferta,1,225,0
+Hope van Dyne,Rolamentos de Roda,Anúncio,0,215,1
+Natasha Romanoff,Correia Serpentina,Recomendação,1,235,1
+Homem-Aranha,Polia Tensora,Anúncio,0,71,0
+Ultron,Radiador,Página de Oferta,0,112,0
+Colossus,Filtro de Óleo,Recomendação,0,159,1
+Nick Fury,Bomba de Água,Recomendação,1,151,1
+Pantera Negra,Mangueira de Radiador,Email Marketing,0,77,1
+Mercúrio,Alternador,Busca,1,109,1
+Bucky Barnes,Bobina de Ignição,Redes Sociais,1,194,1
+Loki Laufeyson,Kit de Embreagem,Página de Oferta,1,203,1
+Duende Verde,Bomba de Combustível,Email Marketing,1,168,1
+Wasp,Kit de Embreagem,Anúncio,0,251,0
+Gamora,Rolamentos de Roda,Email Marketing,1,33,1
+Tony Stark,Correia do Alternador,Recomendação,1,181,1
+Loki Laufeyson,Amortecedores,Busca,1,195,1
+Duende Verde,Conversor Catalítico,Recomendação,1,300,0
+Homem de Ferro,Tampa do Distribuidor,Email Marketing,1,134,0
+Psylocke,Bomba de Direção Hidráulica,Redes Sociais,1,73,0
+Doutor Estranho,Rotor,Página de Oferta,0,154,0
+Polaris,Amortecedores,Redes Sociais,1,176,1
+Polaris,Pneus,Redes Sociais,0,45,0
+Luke Cage,Correia do Alternador,Anúncio,0,290,0
+Vampira,Polia Tensora,Redes Sociais,0,197,1
+Doutor Estranho,Faróis,Anúncio,1,142,0
+Bucky Barnes,Alternador,Busca,0,254,0
+Duende Verde,Vela de Ignição,Página de Oferta,0,182,1
+Gamora,Pastilhas de Freio,Página de Oferta,1,171,0
+Senhor das Estrelas,Mangueira de Radiador,Recomendação,0,35,1
+Ciclope,Fluido de Freio,Busca,0,250,0
+Nick Fury,Bomba de Direção Hidráulica,Redes Sociais,1,185,1
+Havok,Filtro de Óleo,Email Marketing,1,28,0
+Blade,Bomba de Combustível,Email Marketing,0,231,0
+Ciclope,Amortecedores,Recomendação,1,30,0
+Mercúrio,Bomba de Direção Hidráulica,Anúncio,0,49,1
+Justiceiro,Kit de Embreagem,Redes Sociais,0,2,1
+Thanos,Mangueira de Radiador,Anúncio,0,133,0
+Carol Danvers,Kit de Embreagem,Redes Sociais,0,139,0
+Nick Fury,Pneus,Email Marketing,1,278,1
+Ultron,Termostato,Página de Oferta,0,91,1
+Ciclope,Faróis,Redes Sociais,1,208,1
+Blade,Tubo de Escape,Anúncio,0,204,0
+Falcão,Polia Tensora,Anúncio,0,197,1
+Gavião Arqueiro,Pneus,Página de Oferta,1,297,0
+Clint Barton,Rolamentos de Roda,Redes Sociais,0,164,0
+Luke Cage,Tubo de Escape,Anúncio,1,175,0
+James Rhodes,Amortecedores,Recomendação,1,68,1
+Homem de Gelo,Bobina de Ignição,Anúncio,1,58,1
+Viúva Negra,Palhetas de Para-brisa,Busca,1,234,1
+James Rhodes,Bomba de Água,Página de Oferta,1,228,0
+Wolverine,Óleo de Motor,Recomendação,0,117,1
+Natasha Romanoff,Alternador,Anúncio,1,184,1
+Loki,Conversor Catalítico,Anúncio,1,42,0
+Galactus,Bomba de Água,Página de Oferta,0,295,0
+Mercúrio,Discos de Freio,Página de Oferta,0,247,1
+Capitã Marvel,Filtro de Óleo,Anúncio,0,145,0
+Nebula,Kit de Suspensão,Recomendação,0,171,1
+Jessica Jones,Filtro de Óleo,Redes Sociais,1,233,1
+Punho de Ferro,Radiador,Anúncio,1,144,0

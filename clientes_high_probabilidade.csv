@@ -1,0 +1,234 @@
+ID Cliente,Produto Visualizado,Histórico de Navegação,Campanha,Dias desde a última compra,Produto Comprado,Probabilidade de Compra
+Scott Lang,Pinças de Freio,Redes Sociais,0,64,1,87.0% chance de compra
+Professor X,Pinças de Freio,Página de Oferta,0,85,1,85.0% chance de compra
+Hope van Dyne,Bomba de Água,Página de Oferta,0,280,1,73.7% chance de compra
+Hope van Dyne,Bobina de Ignição,Anúncio,0,20,1,75.0% chance de compra
+Nick Fury,Correia de Distribuição,Anúncio,0,158,1,91.0% chance de compra
+Mulher-Hulk,Fluido de Freio,Busca,0,143,1,74.1% chance de compra
+Homem de Gelo,Amortecedores,Redes Sociais,0,246,1,85.0% chance de compra
+Doutor Estranho,Faróis,Página de Oferta,1,222,1,85.5% chance de compra
+Capitã Marvel,Correia Serpentina,Busca,0,294,1,79.2% chance de compra
+Wanda Maximoff,Fluido de Freio,Busca,1,131,1,77.1% chance de compra
+Galactus,Kit de Suspensão,Email Marketing,0,274,1,81.7% chance de compra
+Pepper Potts,Rodas,Redes Sociais,0,101,1,71.5% chance de compra
+Cavaleiro da Lua,Radiador,Anúncio,1,105,1,75.0% chance de compra
+Bruce Banner,Pinças de Freio,Email Marketing,1,291,1,86.5% chance de compra
+Professor X,Tubo de Escape,Email Marketing,1,235,1,79.5% chance de compra
+Scott Lang,Mangueira de Radiador,Recomendação,1,145,1,72.5% chance de compra
+Galactus,Bomba de Direção Hidráulica,Recomendação,1,171,1,92.0% chance de compra
+Pepper Potts,Radiador,Busca,1,163,1,80.5% chance de compra
+Steve Rogers,Faróis,Email Marketing,0,185,1,75.7% chance de compra
+Blade,Polia Tensora,Busca,1,64,0,74.0% chance de compra
+James Rhodes,Junta Homocinética,Recomendação,0,112,1,85.5% chance de compra
+Wolverine,Óleo de Motor,Busca,1,76,1,93.0% chance de compra
+Senhor das Estrelas,Tubo de Escape,Busca,1,40,1,79.5% chance de compra
+Nick Fury,Junta Homocinética,Página de Oferta,1,131,1,78.5% chance de compra
+Gamora,Silenciador,Busca,0,209,1,71.5% chance de compra
+Hope van Dyne,Correia Serpentina,Anúncio,1,295,1,74.0% chance de compra
+Ultron,Pneus,Página de Oferta,0,260,1,80.0% chance de compra
+Justiceiro,Silenciador,Recomendação,0,116,1,92.0% chance de compra
+Senhor das Estrelas,Palhetas de Para-brisa,Redes Sociais,1,26,1,80.0% chance de compra
+Surfista Prateado,Pneus,Redes Sociais,0,134,1,72.5% chance de compra
+Doutor Destino,Rolamentos de Roda,Página de Oferta,1,0,1,82.5% chance de compra
+Scott Lang,Correia Serpentina,Email Marketing,1,30,1,72.5% chance de compra
+Vampira,Polia Tensora,Redes Sociais,1,280,1,93.5% chance de compra
+Mercúrio,Óleo de Motor,Busca,1,83,1,94.5% chance de compra
+Ms Marvel,Bobina de Ignição,Busca,1,84,1,78.5% chance de compra
+T'Challa,Amortecedores,Email Marketing,1,154,1,79.0% chance de compra
+Clint Barton,Radiador,Recomendação,0,211,1,76.5% chance de compra
+Mystério,Correia do Alternador,Recomendação,1,1,1,89.0% chance de compra
+Anjo,Termostato,Página de Oferta,1,117,1,87.5% chance de compra
+Blade,Radiador,Página de Oferta,0,198,1,77.0% chance de compra
+Peter Parker,Alternador,Página de Oferta,0,236,1,85.7% chance de compra
+Peter Parker,Radiador,Redes Sociais,1,192,1,91.5% chance de compra
+Sam Wilson,Pneus,Busca,0,38,1,73.0% chance de compra
+Ultron,Amortecedores,Email Marketing,0,0,1,87.0% chance de compra
+Homem de Ferro,Kit de Embreagem,Redes Sociais,1,28,1,83.0% chance de compra
+Kang o Conquistador,Bomba de Direção Hidráulica,Email Marketing,1,99,1,79.5% chance de compra
+Motoqueiro Fantasma,Pneus,Recomendação,1,60,1,86.0% chance de compra
+Sam Wilson,Conversor Catalítico,Página de Oferta,1,101,1,73.0% chance de compra
+Wolverine,Tubo de Escape,Redes Sociais,0,198,1,78.0% chance de compra
+Kang o Conquistador,Filtro de Ar,Recomendação,1,147,1,81.5% chance de compra
+Jean Grey,Tampa do Distribuidor,Recomendação,1,29,1,77.0% chance de compra
+Scott Lang,Filtro de Ar,Recomendação,0,18,1,78.0% chance de compra
+Luke Cage,Tampa do Distribuidor,Página de Oferta,0,145,1,83.0% chance de compra
+Peter Parker,Bomba de Água,Recomendação,1,103,0,71.5% chance de compra
+Bishop,Correia Serpentina,Página de Oferta,1,246,1,88.0% chance de compra
+Sam Wilson,Rolamentos de Roda,Busca,1,212,1,73.5% chance de compra
+Pantera Negra,Polia Tensora,Email Marketing,1,236,1,93.0% chance de compra
+Homem-Formiga,Cilindro Mestre,Página de Oferta,1,7,1,80.5% chance de compra
+Doutor Destino,Bomba de Direção Hidráulica,Busca,1,277,1,92.5% chance de compra
+Doutor Destino,Amortecedores,Email Marketing,1,43,1,87.0% chance de compra
+Havok,Palhetas de Para-brisa,Página de Oferta,0,162,1,74.5% chance de compra
+Mulher-Hulk,Alternador,Busca,1,89,1,86.5% chance de compra
+Mystério,Polia Tensora,Busca,1,42,1,79.5% chance de compra
+Bishop,Mangueira de Radiador,Anúncio,0,294,1,71.5% chance de compra
+Sam Wilson,Conversor Catalítico,Página de Oferta,1,269,1,80.5% chance de compra
+Tony Stark,Óleo de Motor,Anúncio,0,183,1,84.0% chance de compra
+Kitty Pryde,Silenciador,Página de Oferta,1,151,1,87.0% chance de compra
+Groot,Conversor Catalítico,Anúncio,1,7,1,77.5% chance de compra
+Blade,Pastilhas de Freio,Busca,0,164,1,74.0% chance de compra
+Natasha Romanoff,Discos de Freio,Email Marketing,1,300,1,91.5% chance de compra
+Hope van Dyne,Eixo de Transmissão,Recomendação,1,4,1,94.0% chance de compra
+Feiticeira Escarlate,Kit de Suspensão,Redes Sociais,0,116,1,87.5% chance de compra
+Rei do Crime,Kit de Suspensão,Redes Sociais,1,289,1,90.0% chance de compra
+Soldado Invernal,Polia Tensora,Recomendação,0,204,1,81.0% chance de compra
+Viúva Negra,Tampa do Distribuidor,Redes Sociais,1,71,1,91.0% chance de compra
+Deadpool,Cilindro Mestre,Anúncio,0,6,1,83.0% chance de compra
+Luke Cage,Eixo de Transmissão,Anúncio,1,165,1,79.5% chance de compra
+Tempestade,Junta Homocinética,Página de Oferta,1,238,0,78.0% chance de compra
+Falcão,Rodas,Anúncio,0,205,1,70.0% chance de compra
+Bishop,Kit de Suspensão,Redes Sociais,0,239,1,92.7% chance de compra
+Anjo,Polia Tensora,Busca,0,195,1,84.5% chance de compra
+Hulk,Pinças de Freio,Anúncio,1,262,1,77.0% chance de compra
+Adam Warlock,Bomba de Direção Hidráulica,Redes Sociais,0,178,1,91.0% chance de compra
+Clint Barton,Óleo de Motor,Anúncio,0,295,1,79.7% chance de compra
+Capitã Marvel,Bobina de Ignição,Email Marketing,0,176,1,78.5% chance de compra
+Jessica Jones,Tubo de Escape,Anúncio,1,283,1,82.0% chance de compra
+Clint Barton,Termostato,Redes Sociais,1,288,1,85.0% chance de compra
+Nebula,Polia Tensora,Email Marketing,1,82,1,71.0% chance de compra
+Ms Marvel,Óleo de Motor,Recomendação,0,190,1,74.0% chance de compra
+Demolidor,Correia de Distribuição,Busca,0,65,1,84.5% chance de compra
+Ultron,Vela de Ignição,Redes Sociais,1,162,1,77.0% chance de compra
+Luke Cage,Amortecedores,Página de Oferta,0,205,1,90.0% chance de compra
+Vampira,Polia Tensora,Página de Oferta,1,201,1,90.0% chance de compra
+Jessica Jones,Fluido de Transmissão,Email Marketing,1,153,1,71.0% chance de compra
+Wasp,Kit de Embreagem,Redes Sociais,0,47,1,78.5% chance de compra
+Rocket Raccoon,Tubo de Escape,Email Marketing,1,96,1,72.5% chance de compra
+Nebula,Filtro de Óleo,Redes Sociais,1,224,1,84.0% chance de compra
+Colossus,Anticongelante,Busca,0,114,1,75.0% chance de compra
+Mystério,Cilindro Mestre,Email Marketing,1,299,1,90.0% chance de compra
+Anjo,Tampa do Distribuidor,Redes Sociais,0,273,1,85.5% chance de compra
+Psylocke,Alternador,Página de Oferta,1,145,1,79.5% chance de compra
+Senhor das Estrelas,Faróis,Anúncio,1,191,1,74.0% chance de compra
+Cavaleiro da Lua,Estéreo Automotivo,Página de Oferta,1,11,1,76.0% chance de compra
+Tony Stark,Polia Tensora,Email Marketing,1,49,1,80.0% chance de compra
+Doutor Estranho,Radiador,Redes Sociais,1,209,1,90.0% chance de compra
+Bruce Banner,Polia Tensora,Redes Sociais,0,220,1,89.7% chance de compra
+Noturno,Tampa do Distribuidor,Redes Sociais,1,66,1,91.0% chance de compra
+Loki Laufeyson,Rotor,Recomendação,0,171,1,80.0% chance de compra
+Doutor Destino,Óleo de Motor,Busca,1,100,1,87.0% chance de compra
+Blade,Tampa do Distribuidor,Anúncio,1,3,1,87.0% chance de compra
+Pantera Negra,Cilindro Mestre,Página de Oferta,1,254,1,82.0% chance de compra
+Punho de Ferro,Termostato,Recomendação,0,170,1,87.5% chance de compra
+Tempestade,Anticongelante,Anúncio,0,207,1,79.5% chance de compra
+Ego o Planeta Vivo,Mangueira de Radiador,Página de Oferta,0,119,1,76.0% chance de compra
+Capitã Marvel,Discos de Freio,Página de Oferta,0,34,1,78.5% chance de compra
+Jean Grey,Kit de Embreagem,Recomendação,0,134,1,76.0% chance de compra
+Psylocke,Eixo de Transmissão,Recomendação,0,201,1,81.0% chance de compra
+Carnificina,Bomba de Direção Hidráulica,Busca,1,298,1,89.0% chance de compra
+Homem de Ferro,Bomba de Combustível,Anúncio,0,117,1,76.5% chance de compra
+Jessica Jones,Anticongelante,Recomendação,1,158,1,83.5% chance de compra
+Galactus,Polia Tensora,Email Marketing,1,206,1,89.0% chance de compra
+Tempestade,Tubo de Escape,Anúncio,1,264,1,75.5% chance de compra
+Pepper Potts,Tubo de Escape,Página de Oferta,0,96,1,78.0% chance de compra
+Ciclope,Silenciador,Anúncio,0,90,1,81.5% chance de compra
+Falcão,Polia Tensora,Anúncio,1,184,1,95.5% chance de compra
+Colossus,Pinças de Freio,Redes Sociais,0,87,1,90.0% chance de compra
+Justiceiro,Kit de Suspensão,Página de Oferta,1,233,1,78.5% chance de compra
+Psylocke,Anticongelante,Página de Oferta,1,247,1,85.0% chance de compra
+Jessica Jones,Bomba de Direção Hidráulica,Anúncio,0,4,1,77.0% chance de compra
+Gamora,Correia de Distribuição,Página de Oferta,0,204,1,94.0% chance de compra
+Ultron,Correia de Distribuição,Página de Oferta,0,188,1,98.0% chance de compra
+Cavaleiro da Lua,Anticongelante,Recomendação,1,283,1,77.5% chance de compra
+Colossus,Vela de Ignição,Recomendação,1,76,1,87.5% chance de compra
+Rei do Crime,Vela de Ignição,Página de Oferta,0,56,1,77.0% chance de compra
+Mantis,Bomba de Combustível,Página de Oferta,1,258,1,71.0% chance de compra
+Fera,Pneus,Recomendação,0,116,1,95.0% chance de compra
+Tempestade,Eixo de Transmissão,Recomendação,1,26,1,88.0% chance de compra
+Ultron,Bomba de Direção Hidráulica,Busca,0,163,1,82.0% chance de compra
+Psylocke,Vela de Ignição,Redes Sociais,0,270,1,84.7% chance de compra
+Wasp,Pinças de Freio,Recomendação,1,183,1,83.5% chance de compra
+Viúva Negra,Bateria,Redes Sociais,1,41,1,82.5% chance de compra
+Homem-Aranha,Bomba de Água,Anúncio,1,229,1,86.0% chance de compra
+Adam Warlock,Bomba de Água,Email Marketing,0,228,1,70.7% chance de compra
+Surfista Prateado,Junta Homocinética,Email Marketing,1,5,1,76.0% chance de compra
+Bruce Banner,Polia Tensora,Busca,1,278,1,85.5% chance de compra
+Nick Fury,Vela de Ignição,Redes Sociais,0,255,1,89.7% chance de compra
+Cavaleiro da Lua,Óleo de Motor,Redes Sociais,0,210,1,94.0% chance de compra
+Galactus,Polia Tensora,Email Marketing,1,220,1,94.0% chance de compra
+Venom,Óleo de Motor,Página de Oferta,1,226,1,85.5% chance de compra
+Noturno,Palhetas de Para-brisa,Email Marketing,0,88,1,72.7% chance de compra
+Homem-Formiga,Kit de Embreagem,Recomendação,0,289,1,75.2% chance de compra
+Colossus,Filtro de Ar,Email Marketing,0,11,1,75.2% chance de compra
+Tony Stark,Tampa do Distribuidor,Página de Oferta,0,287,1,87.0% chance de compra
+Kitty Pryde,Rolamentos de Roda,Anúncio,1,138,1,78.5% chance de compra
+Mulher-Hulk,Filtro de Óleo,Redes Sociais,0,219,1,88.7% chance de compra
+Peter Parker,Bobina de Ignição,Anúncio,0,192,1,82.5% chance de compra
+Fera,Correia do Alternador,Recomendação,0,160,1,79.5% chance de compra
+Thor Odinson,Óleo de Motor,Anúncio,1,119,1,75.0% chance de compra
+Homem de Ferro,Correia do Alternador,Recomendação,0,65,1,79.0% chance de compra
+Nebula,Tubo de Escape,Busca,1,101,1,76.5% chance de compra
+Justiceiro,Discos de Freio,Recomendação,0,283,1,84.2% chance de compra
+Gamora,Filtro de Ar,Email Marketing,1,275,1,85.5% chance de compra
+Clint Barton,Discos de Freio,Anúncio,1,261,1,76.5% chance de compra
+Senhor das Estrelas,Silenciador,Redes Sociais,0,87,1,87.5% chance de compra
+Deadpool,Bobina de Ignição,Email Marketing,0,283,1,90.5% chance de compra
+Homem de Gelo,Palhetas de Para-brisa,Redes Sociais,1,186,1,90.5% chance de compra
+Adam Warlock,Rolamentos de Roda,Anúncio,0,112,1,75.5% chance de compra
+Feiticeira Escarlate,Eixo de Transmissão,Redes Sociais,1,197,1,92.0% chance de compra
+Vampira,Polia Tensora,Recomendação,1,92,1,86.0% chance de compra
+Wasp,Kit de Embreagem,Redes Sociais,0,174,1,85.0% chance de compra
+Nebula,Bomba de Direção Hidráulica,Anúncio,1,279,1,86.5% chance de compra
+Pepper Potts,Pneus,Recomendação,0,83,1,90.5% chance de compra
+Drax,Conversor Catalítico,Recomendação,0,124,1,76.5% chance de compra
+Mercúrio,Anticongelante,Recomendação,0,76,1,72.0% chance de compra
+Adam Warlock,Faróis,Recomendação,1,5,1,81.5% chance de compra
+Carol Danvers,Pastilhas de Freio,Email Marketing,0,69,1,70.7% chance de compra
+Scott Lang,Amortecedores,Página de Oferta,0,73,1,85.5% chance de compra
+Magneto,Correia Serpentina,Anúncio,0,286,1,84.2% chance de compra
+Justiceiro,Polia Tensora,Página de Oferta,1,229,1,90.5% chance de compra
+Nick Fury,Pastilhas de Freio,Recomendação,1,66,1,78.0% chance de compra
+Motoqueiro Fantasma,Bateria,Busca,0,19,1,79.0% chance de compra
+Vampira,Amortecedores,Recomendação,1,224,1,95.0% chance de compra
+Gavião Arqueiro,Bobina de Ignição,Anúncio,1,284,1,85.0% chance de compra
+Nova,Termostato,Anúncio,0,248,1,74.2% chance de compra
+Mulher-Hulk,Kit de Suspensão,Busca,0,249,1,70.7% chance de compra
+Anjo,Junta Homocinética,Anúncio,1,184,1,88.0% chance de compra
+Bucky Barnes,Pastilhas de Freio,Recomendação,0,229,1,76.7% chance de compra
+Loki Laufeyson,Junta Homocinética,Página de Oferta,1,21,1,79.5% chance de compra
+T'Challa,Bateria,Busca,1,54,1,88.5% chance de compra
+Blade,Rolamentos de Roda,Anúncio,1,171,1,88.5% chance de compra
+Rei do Crime,Discos de Freio,Recomendação,1,202,1,88.0% chance de compra
+Tony Stark,Kit de Suspensão,Redes Sociais,1,121,1,83.5% chance de compra
+Noturno,Amortecedores,Recomendação,1,61,1,97.5% chance de compra
+Motoqueiro Fantasma,Amortecedores,Página de Oferta,0,290,1,99.0% chance de compra
+Kitty Pryde,Correia de Distribuição,Recomendação,1,62,1,79.0% chance de compra
+Senhor das Estrelas,Correia Serpentina,Email Marketing,1,48,1,72.0% chance de compra
+Soldado Invernal,Correia de Distribuição,Redes Sociais,0,55,1,91.0% chance de compra
+Carol Danvers,Estéreo Automotivo,Busca,1,132,1,77.0% chance de compra
+Justiceiro,Tampa do Distribuidor,Redes Sociais,1,127,1,86.0% chance de compra
+Fera,Silenciador,Recomendação,1,220,1,81.0% chance de compra
+Surfista Prateado,Bomba de Água,Redes Sociais,1,8,1,85.0% chance de compra
+Anjo,Discos de Freio,Recomendação,0,80,1,76.0% chance de compra
+Mantis,Pastilhas de Freio,Redes Sociais,1,274,1,72.0% chance de compra
+Natasha Romanoff,Correia Serpentina,Recomendação,1,235,1,76.5% chance de compra
+Colossus,Filtro de Óleo,Recomendação,0,159,1,82.5% chance de compra
+Nick Fury,Bomba de Água,Recomendação,1,151,1,87.0% chance de compra
+Mercúrio,Alternador,Busca,1,109,1,83.0% chance de compra
+Bucky Barnes,Bobina de Ignição,Redes Sociais,1,194,1,74.0% chance de compra
+Duende Verde,Bomba de Combustível,Email Marketing,1,168,1,70.5% chance de compra
+Gamora,Rolamentos de Roda,Email Marketing,1,33,1,75.0% chance de compra
+Tony Stark,Correia do Alternador,Recomendação,1,181,1,92.0% chance de compra
+Loki Laufeyson,Amortecedores,Busca,1,195,1,90.0% chance de compra
+Polaris,Amortecedores,Redes Sociais,1,176,1,88.0% chance de compra
+Vampira,Polia Tensora,Redes Sociais,0,197,1,94.0% chance de compra
+Duende Verde,Vela de Ignição,Página de Oferta,0,182,1,79.5% chance de compra
+Senhor das Estrelas,Mangueira de Radiador,Recomendação,0,35,1,70.0% chance de compra
+Nick Fury,Bomba de Direção Hidráulica,Redes Sociais,1,185,1,88.0% chance de compra
+Ciclope,Amortecedores,Recomendação,1,30,0,86.5% chance de compra
+Mercúrio,Bomba de Direção Hidráulica,Anúncio,0,49,1,77.0% chance de compra
+Justiceiro,Kit de Embreagem,Redes Sociais,0,2,1,87.0% chance de compra
+Nick Fury,Pneus,Email Marketing,1,278,1,87.5% chance de compra
+Ultron,Termostato,Página de Oferta,0,91,1,84.0% chance de compra
+Ciclope,Faróis,Redes Sociais,1,208,1,84.0% chance de compra
+Falcão,Polia Tensora,Anúncio,0,197,1,85.5% chance de compra
+James Rhodes,Amortecedores,Recomendação,1,68,1,97.5% chance de compra
+Homem de Gelo,Bobina de Ignição,Anúncio,1,58,1,80.5% chance de compra
+Viúva Negra,Palhetas de Para-brisa,Busca,1,234,1,72.0% chance de compra
+James Rhodes,Bomba de Água,Página de Oferta,1,228,0,84.5% chance de compra
+Wolverine,Óleo de Motor,Recomendação,0,117,1,82.0% chance de compra
+Natasha Romanoff,Alternador,Anúncio,1,184,1,92.5% chance de compra
+Mercúrio,Discos de Freio,Página de Oferta,0,247,1,87.2% chance de compra
+Nebula,Kit de Suspensão,Recomendação,0,171,1,75.0% chance de compra
+Jessica Jones,Filtro de Óleo,Redes Sociais,1,233,1,81.5% chance de compra
